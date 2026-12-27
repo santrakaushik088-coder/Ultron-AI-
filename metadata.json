@@ -1,0 +1,11 @@
+{
+  "name": "Remix ULTRON AI",
+  "description": "Silver metallic humanoid AI assistant command deck for Mahi with Groq reasoning, ElevenLabs multilingual voice, Voice Studio, memory, tools, and Android Kotlin source kit.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
